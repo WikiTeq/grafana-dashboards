@@ -239,23 +239,23 @@
         {
           "expr": "sum by (domain, node) (increase(mediawiki_ddos_requests_allowed{domain=~\"$domain\",node=~\"$node\"}[1m]))",
           "interval": "",
-          "legendFormat": "Allowed {{domain}} {{node}}",
+          "legendFormat": "allowed (anon index) {{domain}} {{node}}",
           "refId": "A"
         },
         {
           "expr": "sum by (domain, node) (increase(mediawiki_ddos_requests_banned{domain=~\"$domain\",node=~\"$node\"}[1m]))",
           "interval": "",
-          "legendFormat": "Banned {{domain}} {{node}}",
+          "legendFormat": "banned (anon index) {{domain}} {{node}}",
           "refId": "B"
         },
         {
           "expr": "sum by (domain, node) (increase(mediawiki_ddos_requests_total{domain=~\"$domain\",node=~\"$node\"}[1m]))",
           "interval": "",
-          "legendFormat": "Total {{domain}} {{node}}",
+          "legendFormat": "total (anon index) {{domain}} {{node}}",
           "refId": "C"
         }
       ],
-      "title": "Total Request Rate",
+      "title": "Anonymous index allow/ban rate",
       "type": "timeseries"
     },
     {
